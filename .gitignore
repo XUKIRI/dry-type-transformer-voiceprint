@@ -18,6 +18,6 @@ venv/
 *.swp
 *~
 
-# GitHub rejects files over 100 MB; keep these archives local / on Feishu / Zenodo
+# 这两个压缩包留在本地，来源见旁边的说明
 干式变压器异常声纹公开参考数据_Zhang2023_Zenodo10012005.rar
 公开数据/机械臂_DCASE2024_RoboticArm_train.zip
