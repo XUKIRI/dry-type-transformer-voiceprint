@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+
+# Editors / tooling
+.idea/
+.vscode/
+*.swp
+*~
+
+# GitHub rejects files over 100 MB; keep these archives local / on Feishu / Zenodo
+干式变压器异常声纹公开参考数据_Zhang2023_Zenodo10012005.rar
+公开数据/机械臂_DCASE2024_RoboticArm_train.zip
